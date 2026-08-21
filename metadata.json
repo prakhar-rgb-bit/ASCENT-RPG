@@ -1,0 +1,6 @@
+{
+  "name": "Cyber Gym",
+  "description": "AI-Powered Red vs Blue Cybersecurity Training, CTF Arena & Defense RPG Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
